@@ -63,6 +63,6 @@ Built using **MONAI dictionary-based transforms**:
 ### Installation
 ```bash
 # Clone repository
-git clone https://github.com/yourusername/brats-3d-unet.git
-cd brats-3d-unet
+git clone https://github.com/nandhishtr/BrainTumorSegmentation.git
+cd BrainTumorSegmentation
 
